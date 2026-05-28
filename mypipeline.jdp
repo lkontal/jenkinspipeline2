@@ -3,6 +3,7 @@ pipeline {
     stages {
         stage ('PULL STAGE') {
             steps {
+                 git 'https://github.com/lkontal/jenkinspipeline2.git'
                 echo "PULL SUCCESS"
             }
         }
